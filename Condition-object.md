@@ -1,4 +1,4 @@
-"Condition object" is used in the "[$.depend]()" method.  
+"Condition object" is used in the "[$.depend](https://github.com/garafu/jquery.depend/wiki/$.depend)" method.  
 This object has following properties.
 
  * **Properties**
