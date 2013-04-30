@@ -24,7 +24,21 @@ Example:
     window.alert(message);
 
 
-API documentation
+INDEX
 ----------------------------
 
+ * API Documentation
+   * [$.browser](https://github.com/garafu/jquery.depend/wiki/$.browser)
+   * [$.browser.version](https://github.com/garafu/jquery.depend/wiki/$.browser.version)
+   * [$.platform](https://github.com/garafu/jquery.depend/wiki/$.platform)
+   * [$.depend](https://github.com/garafu/jquery.depend/wiki/$.depend)
 
+
+License
+--------------------------
+"jQuery.depend" plugin released under the MIT license.  
+Please see MIT-LICENSE.txt for details.
+
+This project using following codes.
+ * [jQuery](https://github.com/jquery/jquery)
+ * [jasmine](https://github.com/pivotal/jasmine)
