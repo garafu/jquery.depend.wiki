@@ -1,7 +1,7 @@
 "jquery.depend" is a jQuery plugin. This plugin provides following features. 
 
- * browser detection.
- * platform detection.
+ * browser detection(msie, firefox, chrome...).
+ * platform detection(mobile, tablet, pc...).
  * resolution of browser dependency.
 
 This plugin use 'window.navigator.userAgent' string, when detect user's browser and platform.
@@ -27,13 +27,14 @@ Example:
 INDEX
 ----------------------------
 
+ * [Installation](https://github.com/garafu/jquery.depend/wiki/Installation)
  * API Documentation
    * [$.browser](https://github.com/garafu/jquery.depend/wiki/$.browser)
    * [$.browser.version](https://github.com/garafu/jquery.depend/wiki/$.browser.version)
    * [$.platform](https://github.com/garafu/jquery.depend/wiki/$.platform)
    * [$.depend](https://github.com/garafu/jquery.depend/wiki/$.depend)
      * [Condition object](https://github.com/garafu/jquery.depend/wiki/Condition-object)
-
+ * [Release Note](https://github.com/garafu/jquery.depend/wiki/ReleaseNote)
 
 License
 --------------------------
