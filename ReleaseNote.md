@@ -1,0 +1,22 @@
+This page describes release summary.
+****************************
+## V1.1.0
+**2013-05-11 22:50:41**
+
+ * Compiled source file.
+ * Add feature of detail detection for mobile deveice. 
+
+
+## V1.0.1
+**2013-04-30 07:22:01**
+
+ * Modify information files.
+
+
+## V1.0.0
+**2013-04-30 06:29:56**
+
+ * Create new release.
+   * browser detection.
+   * platform deteiction.
+   * solution for dependency problem.
