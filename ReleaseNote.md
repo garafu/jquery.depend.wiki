@@ -1,5 +1,11 @@
 This page describes release summary.
 ****************************
+## V1.1.1
+**2013-05-19 01:00:06**
+
+ * Support "Kindle fire".
+
+
 ## V1.1.0
 **2013-05-11 22:50:41**
 
