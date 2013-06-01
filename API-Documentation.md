@@ -1,3 +1,4 @@
+ * [_global_](https://github.com/garafu/jquery.depend/wiki/_global_)
  * [$.browser](https://github.com/garafu/jquery.depend/wiki/$.browser)
  * [$.browser.version](https://github.com/garafu/jquery.depend/wiki/$.browser.version)
  * [$.platform](https://github.com/garafu/jquery.depend/wiki/$.platform)
