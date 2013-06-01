@@ -1,5 +1,13 @@
 This page describes release summary.
 ****************************
+## next...
+
+These features are already committed, but has not been tagged.
+
+ * Modify wrong detection of iphone chrome.
+ * Create [DEMO page](http://garafu.github.io/jquery.depend/demo/index.html).
+ * Support backward compatibility(older than jQuery 1.9).
+
 ## V1.1.1
 **2013-05-19 01:00:06**
 
