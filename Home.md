@@ -35,6 +35,7 @@ INDEX
 
  * [Installation](https://github.com/garafu/jquery.depend/wiki/Installation)
  * [API Documentation](https://github.com/garafu/jquery.depend/wiki/API-Documentation)
+   * [_global_](https://github.com/garafu/jquery.depend/wiki/_global_)
    * [$.browser](https://github.com/garafu/jquery.depend/wiki/$.browser)
    * [$.browser.version](https://github.com/garafu/jquery.depend/wiki/$.browser.version)
    * [$.platform](https://github.com/garafu/jquery.depend/wiki/$.platform)
