@@ -4,7 +4,7 @@ This page describes release summary.
 
 
 ## V1.1.2
-** 2013-06-19 08:15:02**
+**2013-06-19 08:15:02**
 
  * Modify wrong detection of iphone chrome, iphone mercury, iphone opera.
  * Create [DEMO page](http://garafu.github.io/jquery.depend/demo/index.html).
