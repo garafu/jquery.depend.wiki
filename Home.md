@@ -39,9 +39,10 @@ INDEX
    * [$.browser](https://github.com/garafu/jquery.depend/wiki/$.browser)
    * [$.browser.version](https://github.com/garafu/jquery.depend/wiki/$.browser.version)
    * [$.platform](https://github.com/garafu/jquery.depend/wiki/$.platform)
-   * [$.depend(args...)](https://github.com/garafu/jquery.depend/wiki/$.depend(args...))
+   * [$.depend(args...)][1]
      * [Condition object](https://github.com/garafu/jquery.depend/wiki/Condition-object)
  * [Release Note](https://github.com/garafu/jquery.depend/wiki/ReleaseNote)
+[1]:https://github.com/garafu/jquery.depend/wiki/$.depend(args...)
 
 License
 --------------------------
