@@ -3,6 +3,12 @@ This page describes release summary.
 ## next...
 
 
+## V1.1.3
+**2013-08-05 07:22:49**
+
+ * Add platform architecture detection (like x86, x64 ...)
+ * Add browser executing architecture detection (like x86, x64 ...)
+
 ## V1.1.2
 **2013-06-19 08:15:02**
 
