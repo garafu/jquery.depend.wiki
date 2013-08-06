@@ -2,6 +2,7 @@ This page describes release summary.
 ****************************
 ## next...
 
+ * Support "Internet Explorer 11".
 
 ## V1.1.3
 **2013-08-05 07:22:49**
