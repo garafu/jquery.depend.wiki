@@ -2,7 +2,9 @@ This page describes release summary.
 ****************************
 ## next...
 
- * Support "Internet Explorer 11".
+ * Support "Internet Explorer 11", "Opera Mobile".
+ * Add rendering engine detection.
+ * Modify some script error.
 
 ## V1.1.3
 **2013-08-05 07:22:49**
