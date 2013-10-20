@@ -2,6 +2,10 @@ This page describes release summary.
 ****************************
 ## next...
 
+## V1.1.5
+**2013-10-20 07:04:22**
+ * Mofidy IE11 detection.
+
 ## V1.1.4
 **2013-10-20 06:03:19**
  * Support "Internet Explorer 11", "Opera Mobile".
